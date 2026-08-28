@@ -26,6 +26,6 @@
     "noUnusedParameters": false,
     "noPropertyAccessFromIndexSignature": false
   },
-  "include": ["*.ts", "server/gateway/**/*.ts", "sdk/**/*.ts"],
+  "include": ["*.ts", "server/gateway/**/*.ts", "sdk/**/*.ts", "fleet/**/*.ts"],
   "exclude": ["server/engine", "server/webclient", "node_modules"]
 }
